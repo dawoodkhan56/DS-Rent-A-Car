@@ -642,15 +642,6 @@
         /* ==================== 
            CONTACT / BOOKING 
            ==================== */
-
-@media (max-width: 768px) {
-        .contact-wrap {
-        grid-template-columns: 1fr;
-        padding: 20px;
-        gap: 20px;
-       }
-       }
-    
     
         .contact-wrap {
             display: grid;
@@ -661,7 +652,18 @@
             border-radius: 20px;
             border: 1px solid var(--border);
             box-shadow: var(--shadow);
+         }
+
+
+
+        @media (max-width: 768px) {
+       .contact-wrap {
+           grid-template-columns: 1fr;
+           padding: 20px;
+           gap: 20px;
         }
+        }
+    
 
         .form-group {
             margin-bottom: 20px;
